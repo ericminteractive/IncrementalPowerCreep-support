@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Incremental Power Creep</title>
+<style>
+  :root {
+    --ink: #151517; --muted: #7b7b81; --link: #106bff;
+    --bg: #ffffff; --rule: #e3e3e6; --panel: #f6f6f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #ececef; --muted: #9a9aa2; --link: #6ba5ff;
+      --bg: #151517; --rule: #303035; --panel: #1e1e22;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0 auto; padding: 40px 22px 72px; max-width: 43rem;
+    background: var(--bg); color: var(--ink);
+    font: 16px/1.55 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  h1 { font-size: 1.45rem; margin: 0 0 3px; }
+  h2 {
+    font-size: 1rem; margin: 34px 0 10px; padding-top: 14px;
+    border-top: 1px solid var(--rule);
+  }
+  p, li { margin: 0 0 14px; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 7px; }
+  a { color: var(--link); }
+  .stamp { color: var(--muted); font-size: .8rem; margin-bottom: 22px; }
+  .lede {
+    background: var(--panel); border-radius: 10px;
+    padding: 16px 18px; margin: 0 0 8px;
+  }
+  .lede p:last-child { margin-bottom: 0; }
+  .foot { color: var(--muted); font-size: .78rem; margin-top: 40px; }
+</style>
+</head>
+<body>
+
+<h1>Privacy Policy</h1>
+<p class="stamp">Incremental Power Creep &middot; Last updated: December 11, 2026</p>
+
+<div class="lede">
+  <p><b>Short version:</b> Your game stays saved on your device. Every player joins the online Leaderboard,
+  so the game sends a random player id, your hero's generated name, and your gameplay numbers to my server.
+  The game never asks for your name, email address, contacts, or location. There are no ads, no third party
+  analytics, and no tracking. You can wipe everything my server holds about you right from Settings.</p>
+</div>
+
+<h2>What stays on your device</h2>
+<p>The game saves your progress, your settings, and a random secret key on your device. It creates that
+secret key the first time you open the game and stores it in the iOS Keychain. If you use iCloud Backup,
+Apple includes this data in your device backup under Apple's own terms.</p>
+
+<h2>What the game sends to my server</h2>
+<ul>
+  <li><b>A random player id.</b> The game generates it on your device. It is not your Apple ID, and nothing
+  ties it to your name. My server also stores a one way hash of your secret key so only your copy of the
+  game can update your hero.</li>
+  <li><b>Your Leaderboard entry.</b> This includes your hero's name and the numbers the Leaderboard ranks,
+  like your level, your progress, and the games you have beaten. The game generates every hero name, so
+  players cannot type their own. Other players can see this entry.</li>
+  <li><b>An App Attest check.</b> The game uses Apple's App Attest service so my server can verify that
+  uploads come from a real copy of the game on an Apple device. My server stores the key Apple's service
+  creates for your copy of the game.</li>
+</ul>
+
+<h2>Sign in with Apple (optional)</h2>
+<p>You can use Sign in with Apple in Settings to bind your hero so you can restore it on a new device. The
+game never asks Apple for your name or email address. My server saves only a keyed hash of the id Apple
+gives the game, plus a copy of your latest save for restoring. If you never sign in, the game sends nothing
+about your Apple ID.</p>
+
+<h2>Where your data lives</h2>
+<p>Supabase, Inc. runs my server in the United States. My server tables never store your IP address.
+Supabase keeps it briefly in its own request logs to run the service, under
+<a href="https://supabase.com/privacy">Supabase's privacy policy</a>.</p>
+
+<h2>Deleting your data</h2>
+<p>Open Settings and tap <b>Delete my data</b> to erase everything my server holds about your hero. That
+removes your Leaderboard entry and history, your cloud save, your Apple link, and everything else stored
+with your hero. Your game on your device stays untouched. Because the Leaderboard is part of the game, your
+hero will appear again as a new entry the next time your game uploads. You can also email me to ask for
+deletion (see Contact).</p>
+
+<h2>Keeping the Leaderboard fair</h2>
+<p>I can hide a cheating hero from the Leaderboard. When I do, my server keeps hashes of that hero's keys so
+the same copy of the game stays hidden.</p>
+
+<h2>In app purchases</h2>
+<p>Tip Jar purchases are optional, and Apple processes every one. I never receive your card number or
+billing details. The game checks and restores what you bought directly with Apple on your device. My
+server keeps a list of the Tip Jar items you bought and when, so I can check the Leaderboard stays fair.</p>
+
+<h2>Ads, analytics, and tracking</h2>
+<p>The game has no ads, no third party analytics, and no tracking software. I never track you across other
+apps or websites, and I never sell or share your data. If you chose to share diagnostics with developers,
+Apple may send me anonymous crash and usage diagnostics through App Store Connect under Apple's own
+terms.</p>
+
+<h2>Children's privacy</h2>
+<p>I do not aim this game at children under 13, and it never asks anyone for personal information.</p>
+
+<h2>Changes to this policy</h2>
+<p>If I update this policy, I will post the new version on this page with a fresh "Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Email me at <a href="mailto:ericminteractive@gmail.com">ericminteractive@gmail.com</a> if you have
+questions about this policy or want to ask for data deletion.</p>
+
+<p class="foot">This policy applies to the Incremental Power Creep mobile app. See also <a href="support.html">Support</a>.</p>
+
+</body>
+</html>
